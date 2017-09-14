@@ -1,1 +1,16 @@
-Welcome to the sp-dev-fx-property-controls wiki!
+# Reusable property pane controls for the SharePoint Framework solutions
+
+This repository provides developers with a set of reusable property pane controls that can be used in their SharePoint Framework (SPFx) solutions.
+
+## Getting started
+
+Check out how to get started here: [Getting started](./Getting-started).
+
+## Controls
+
+The following controls are currently available:
+
+- [PropertyFieldDateTimePicker](./PropertyFieldDateTimePicker) (Property pane date and time selector)
+- [PropertyFieldListPicker](./PropertyFieldListPicker) (Property pane list selector)
+- [PropertyFieldPeoplePicker](./PropertyFieldPeoplePicker) (Property pane people / group selector)
+- [PropertyFieldTermPicker](./PropertyFieldTermPicker) (Property pane managed metadata term selector)
