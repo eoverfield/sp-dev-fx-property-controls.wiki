@@ -19,17 +19,17 @@ The control can be configured to be date only or date and time.
 
 ## How to use this control in your solutions
 
-1. Check that you installed the `@sharepoint/dev-property-controls` dependency. Check out The [getting started](./Getting-started) page for more information about installing the dependency.
+1. Check that you installed the `@pnp/dev-property-controls` dependency. Check out The [getting started](./Getting-started) page for more information about installing the dependency.
 2. Import the following modules to your component:
 
 ```TypeScript
-import { PropertyFieldDateTimePicker, IDateConvention, ITimeConvention } from '@sharepoint/dev-property-controls/lib/PropertyFieldDateTimePicker';
+import { PropertyFieldDateTimePicker, IDateConvention, ITimeConvention } from '@pnp/dev-property-controls/lib/PropertyFieldDateTimePicker';
 ```
 
 3. Create a new property for your web part, for example:
 
 ```TypeScript
-import { IDateTimeFieldValue } from "@sharepoint/dev-property-controls/lib/PropertyFieldDateTimePicker";
+import { IDateTimeFieldValue } from "@pnp/dev-property-controls/lib/PropertyFieldDateTimePicker";
 
 export interface IPropertyControlsTestWebPartProps {
   datetime: IDateTimeFieldValue;

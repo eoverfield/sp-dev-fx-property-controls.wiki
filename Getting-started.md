@@ -2,12 +2,12 @@
 
 ## Installation
 
-To get started you have to install the following dependency to your project: `@sharepoint/dev-property-controls`.
+To get started you have to install the following dependency to your project: `@pnp/dev-property-controls`.
 
 Enter the following command to install the dependency to your project:
 
 ```
-npm install @sharepoint/dev-property-controls --save --save-exact
+npm install @pnp/dev-property-controls --save --save-exact
 ```
 
 ## Next Steps

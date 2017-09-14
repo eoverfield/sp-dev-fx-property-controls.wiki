@@ -22,17 +22,17 @@ This control generates a term picker that can be used in the property pane of yo
 
 ## How to use this control in your solutions
 
-1. Check that you installed the `@sharepoint/dev-property-controls` dependency. Check out The [getting started](./Getting-started) page for more information about installing the dependency.
+1. Check that you installed the `@pnp/dev-property-controls` dependency. Check out The [getting started](./Getting-started) page for more information about installing the dependency.
 2. Import the following modules to your component:
 
 ```TypeScript
-import { PropertyFieldTermPicker } from '@sharepoint/dev-property-controls/lib/PropertyFieldTermPicker';
+import { PropertyFieldTermPicker } from '@pnp/dev-property-controls/lib/PropertyFieldTermPicker';
 ```
 
 3. Create a new property for your web part, for example:
 
 ```TypeScript
-import { ICheckedTerms } from "@sharepoint/dev-property-controls/lib/PropertyFieldTermPicker";
+import { ICheckedTerms } from "@pnp/dev-property-controls/lib/PropertyFieldTermPicker";
 
 export interface IPropertyControlsTestWebPartProps {
   terms: ICheckedTerms;
