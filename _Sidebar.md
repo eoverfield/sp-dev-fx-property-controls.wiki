@@ -1,7 +1,7 @@
 - [Home](./Home)
 - [Getting started](./Getting-started)
 - Controls
-  - [PropertyFieldDatePicker](./PropertyFieldDatePicker)
+  - [PropertyFieldDateTimePicker](./PropertyFieldDateTimePicker)
   - [PropertyFieldListPicker](./PropertyFieldListPicker)
   - [PropertyFieldPeoplePicker](./PropertyFieldPeoplePicker)
   - [PropertyFieldTermPicker](./PropertyFieldTermPicker)
