@@ -15,17 +15,17 @@ The control can be configured as a single or multi-selection list picker:
 
 ## How to use this control in your solutions
 
-1. Check that you installed the `@pnp/dev-property-controls` dependency. Check out The [getting started](./Getting-started) page for more information about installing the dependency.
+1. Check that you installed the `@pnp/spfx-property-controls` dependency. Check out The [getting started](./Getting-started) page for more information about installing the dependency.
 2. Import the following modules to your component:
 
 ```TypeScript
-import { PropertyFieldListPicker, PropertyFieldListPickerOrderBy } from '@pnp/dev-property-controls/lib/PropertyFieldListPicker';
+import { PropertyFieldListPicker, PropertyFieldListPickerOrderBy } from '@pnp/spfx-property-controls/lib/PropertyFieldListPicker';
 ```
 
 3. Create a new property for your web part, for example:
 
 ```TypeScript
-import { IDateTimeFieldValue } from "@pnp/dev-property-controls/lib/PropertyFieldDateTimePicker";
+import { IDateTimeFieldValue } from "@pnp/spfx-property-controls/lib/PropertyFieldDateTimePicker";
 
 export interface IPropertyControlsTestWebPartProps {
   lists: string | string[]; // Stores the list ID(s)
