@@ -25,8 +25,6 @@ import { PropertyFieldListPicker, PropertyFieldListPickerOrderBy } from '@pnp/sp
 3. Create a new property for your web part, for example:
 
 ```TypeScript
-import { IDateTimeFieldValue } from "@pnp/spfx-property-controls/lib/PropertyFieldDateTimePicker";
-
 export interface IPropertyControlsTestWebPartProps {
   lists: string | string[]; // Stores the list ID(s)
 }
