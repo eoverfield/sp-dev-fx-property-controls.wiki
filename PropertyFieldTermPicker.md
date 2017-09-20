@@ -84,3 +84,5 @@ Interface `ICheckedTerms`
 | name | string | yes | The name of the term |
 | path | string | yes | The path of the term |
 | termSet | string | yes | The parent term set of the term |
+
+![](https://telemetry.sharepointpnp.com/sp-dev-fx-property-controls/wiki/PropertyFieldTermPicker)

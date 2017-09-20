@@ -14,3 +14,5 @@ The following controls are currently available:
 - [PropertyFieldListPicker](./PropertyFieldListPicker) (Property pane list selector)
 - [PropertyFieldPeoplePicker](./PropertyFieldPeoplePicker) (Property pane people / group selector)
 - [PropertyFieldTermPicker](./PropertyFieldTermPicker) (Property pane managed metadata term selector)
+
+![](https://telemetry.sharepointpnp.com/sp-dev-fx-property-controls/wiki)

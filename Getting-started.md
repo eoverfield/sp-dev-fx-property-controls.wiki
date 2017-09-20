@@ -13,3 +13,5 @@ npm install @pnp/spfx-property-controls --save --save-exact
 ## Next Steps
 
 Once you installed the dependency you can start using the controls in your solution. Go to the homepage of the wiki to get an overview of all the available controls: [home](./Home).
+
+![](https://telemetry.sharepointpnp.com/sp-dev-fx-property-controls/wiki/GettingStarted)

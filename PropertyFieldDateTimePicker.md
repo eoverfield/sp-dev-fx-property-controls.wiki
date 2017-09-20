@@ -92,3 +92,5 @@ Enum `TimeConvention`
 | ---- | ---- |
 | Hours12 | Specify the hours in 12-hours (AM / PM) time convention. |
 | Hours24 | Specify the hours in 24-hours time convention. |
+
+![](https://telemetry.sharepointpnp.com/sp-dev-fx-property-controls/wiki/PropertyFieldDateTimePicker)

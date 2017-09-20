@@ -50,7 +50,7 @@ PropertyFieldListPicker('singleList', {
 
 ## Implementation
 
-The `PropertyFieldDateTimePicker` control can be configured with the following properties:
+The `PropertyFieldListPicker` control can be configured with the following properties:
 
 | Property | Type | Required | Description |
 | ---- | ---- | ---- | ---- |
@@ -74,3 +74,5 @@ Enum `PropertyFieldListPickerOrderBy`
 | ---- | ---- |
 | Id | Sort by list / library ID |
 | Title | Sort by list / library title |
+
+![](https://telemetry.sharepointpnp.com/sp-dev-fx-property-controls/wiki/PropertyFieldListPicker)

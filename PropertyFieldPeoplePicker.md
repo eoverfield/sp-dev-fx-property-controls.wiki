@@ -90,3 +90,5 @@ The `PrincipalType` enum can be used to specify the types of information you wan
 | Users | To specify if you want to retrieve users. |
 | Security | To specify if you want to retrieve security groups. |
 | SharePoint | To specify if you want to retrieve SharePoint groups. |
+
+![](https://telemetry.sharepointpnp.com/sp-dev-fx-property-controls/wiki/PropertyFieldPeoplePicker)
