@@ -23,7 +23,7 @@ The control can be configured to be date only or date and time.
 2. Import the following modules to your component:
 
 ```TypeScript
-import { PropertyFieldDateTimePicker, IDateConvention, ITimeConvention } from '@pnp/spfx-property-controls/lib/PropertyFieldDateTimePicker';
+import { PropertyFieldDateTimePicker, DateConvention, TimeConvention } from '@pnp/spfx-property-controls/lib/PropertyFieldDateTimePicker';
 ```
 
 3. Create a new property for your web part, for example:
@@ -42,11 +42,9 @@ export interface IPropertyControlsTestWebPartProps {
 PropertyFieldDateTimePicker('datetime', {
   label: 'Select the date and time',
   initialDate: this.properties.datetime,
-  dateConvention: IDateConvention.DateTime,
-  timeConvention: ITimeConvention.Hours12,
+  dateConvention: DateConvention.DateTime,
+  timeConvention: TimeConvention.Hours12,
   onPropertyChange: this.onPropertyPaneFieldChanged,
-  render: this.render.bind(this),
-  disableReactivePropertyChanges: this.disableReactivePropertyChanges,
   properties: this.properties,
   onGetErrorMessage: null,
   deferredValidationTime: 0,
