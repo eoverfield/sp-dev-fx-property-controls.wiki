@@ -1,7 +1,9 @@
 - [Home](./Home)
 - [Getting started](./Getting-started)
 - Controls
+  - [PropertyFieldColorPicker](./PropertyFieldColorPicker)
   - [PropertyFieldDateTimePicker](./PropertyFieldDateTimePicker)
   - [PropertyFieldListPicker](./PropertyFieldListPicker)
   - [PropertyFieldPeoplePicker](./PropertyFieldPeoplePicker)
+  - [PropertyFieldSpinButton](./PropertyFieldSpinButton)
   - [PropertyFieldTermPicker](./PropertyFieldTermPicker)

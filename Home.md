@@ -10,9 +10,11 @@ Check out how to get started here: [Getting started](./Getting-started).
 
 The following controls are currently available:
 
+- [PropertyFieldColorPicker](./PropertyFieldColorPicker) (Property pane color picker)
 - [PropertyFieldDateTimePicker](./PropertyFieldDateTimePicker) (Property pane date and time selector)
 - [PropertyFieldListPicker](./PropertyFieldListPicker) (Property pane list selector)
 - [PropertyFieldPeoplePicker](./PropertyFieldPeoplePicker) (Property pane people / group selector)
+- [PropertyFieldSpinButton](./PropertyFieldSpinButton) (Property pane spin button)
 - [PropertyFieldTermPicker](./PropertyFieldTermPicker) (Property pane managed metadata term selector)
 
 ![](https://telemetry.sharepointpnp.com/sp-dev-fx-property-controls/wiki)
