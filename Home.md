@@ -17,4 +17,10 @@ The following controls are currently available:
 - [PropertyFieldSpinButton](./PropertyFieldSpinButton) (Property pane spin button)
 - [PropertyFieldTermPicker](./PropertyFieldTermPicker) (Property pane managed metadata term selector)
 
+The following controls are extended controls that show a callout next to the label
+
+- [PropertyFieldDropdownWithCallout](./PropertyFieldDropdownWithCallout) (Property dropdown field with callout)
+- [PropertyFieldTextWithCallout](./PropertyFieldTextWithCallout) (Property text field with callout)
+- [PropertyFieldToggleWithCallout](./PropertyFieldToggleWithCallout) (Property toggle field with callout)
+
 ![](https://telemetry.sharepointpnp.com/sp-dev-fx-property-controls/wiki)
