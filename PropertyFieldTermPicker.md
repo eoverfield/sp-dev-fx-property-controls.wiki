@@ -65,16 +65,21 @@ The `PropertyFieldTermPicker` control can be configured with the following prope
 | ---- | ---- | ---- | ---- |
 | label | string | yes | Property field label displayed on top. |
 | panelTitle | string | yes | TermSet Picker Panel title. |
-| disabled | boolean | no | Specify if the control needs to be disabled. |
-| context | WebPartContext | yes | Context of the current web part. |
-| initialValues | ICheckedTerms | no | Defines the selected by default term sets. |
-| allowMultipleSelections | boolean | no | Defines if the user can select only one or many term sets. Default value is false. |
-| excludeSystemGroup | boolean | no | Indicator to define if the system Groups are exclude. Default is false. |
-| onPropertyChange | function | yes | Defines a onPropertyChange function to raise when the date gets changed. |
-| properties | any | yes | Parent web part properties, this object is use to update the property value.  |
 | key | string | yes | An unique key that indicates the identity of this control. |
-| onGetErrorMessage | function | no | The method is used to get the validation error message and determine whether the input value is valid or not. See [this documentation](https://dev.office.com/sharepoint/docs/spfx/web-parts/guidance/validate-web-part-property-values) to learn how to use it. |
+| context | WebPartContext | yes | Context of the current web part. |
+| properties | any | yes | Parent web part properties, this object is use to update the property value.  |
+| onPropertyChange | function | yes | Defines a onPropertyChange function to raise when the date gets changed. |
+| allowMultipleSelections | boolean | no | Defines if the user can select only one or many term sets. Default value is false. |
 | deferredValidationTime | number | no | Control will start to validate after users stop typing for `deferredValidationTime` milliseconds. Default value is 200. |
+| disabled | boolean | no | Specify if the control needs to be disabled. |
+| disabledTermIds | string[] | no | Specify an array of terms that should be disabled in the term set so that they cannot be selected |
+| excludeSystemGroup | boolean | no | Indicator to define if the system Groups are exclude. Default is false. |
+| hideTermStoreName | boolean | no | Specifies if you want to show or hide the term store name from the panel. Default is false. |
+| initialValues | ICheckedTerms | no | Defines the selected by default term sets. |
+| isTermSetSelectable | boolean | no | Specify if the term set itself is selectable in the tree view. Default is false. |
+| limitByGroupNameOrID | string | no | Limit the term sets that can be used by the group name or ID |
+| limitByTermsetNameOrID | string | no | Limit the terms that can be picked by the Term Set name or ID |
+| onGetErrorMessage | function | no | The method is used to get the validation error message and determine whether the input value is valid or not. See [this documentation](https://dev.office.com/sharepoint/docs/spfx/web-parts/guidance/validate-web-part-property-values) to learn how to use it. |
 
 Interface `ICheckedTerms`
 
